@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2F80ED&height=230&section=header&text=Adarsh%20Shukla&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%7C%20Aspiring%20Frontend%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F80ED&center=true&vCenter=true&width=760&height=45&lines=Aspiring+Frontend+Web+Developer;C+%7C+C%2B%2B+%7C+Java+%7C+Python;Learning+DSA+%26+Problem+Solving;Exploring+Data+Analytics;Building+Projects+%26+Improving+Every+Day" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F80ED&center=true&vCenter=true&width=760&height=45&lines=Aspiring+Frontend+Web+Developer;Building+DataPilot+AI+%F0%9F%9A%80;C+%7C+C%2B%2B+%7C+Java+%7C+Python;Learning+DSA+%26+Problem+Solving;Exploring+Data+Analytics;Building+Projects+%26+Improving+Every+Day" alt="Typing animation" />
 
 <br/>
 
@@ -35,10 +35,11 @@ My goal is to become a skilled **Software Engineer** and build useful, real-worl
 
 **Currently**
 
+- Building **DataPilot AI**, an AI-powered data analytics platform with a hand-crafted vanilla JS frontend
 - Building **Smart Question Predictor**, a tool to help students prepare for exams
 - Strengthening **Data Structures & Algorithms** through consistent practice
 - Growing my **frontend skills** with HTML, CSS and JavaScript
-- Exploring **Excel & Data Analytics** for cleaning, analysis and visualization
+- Exploring **Data Analytics** with Excel, Pandas and Python
 
 </td>
 <td width="38%" valign="top">
@@ -51,6 +52,7 @@ focus:
   - Data Structures & Algorithms
   - Data Analytics
 languages: [C, C++, Java, Python]
+building: DataPilot AI
 goal: Software Engineer
 status: Learning, building, improving
 ```
@@ -65,6 +67,18 @@ status: Learning, building, improving
 <h2 align="center">Featured Projects</h2>
 
 <table align="center">
+<tr>
+<td colspan="2" valign="top">
+
+### 🚀 DataPilot AI &nbsp; <img src="https://img.shields.io/badge/status-in%20progress-2F80ED?style=flat-square" alt="In progress" />
+*Upload Your Data. Let AI Do The Rest.*
+
+An AI-powered data analytics platform where users upload CSV/Excel datasets and get automated data profiling, cleaning, EDA, visualizations, AI insights and downloadable reports. Built with a custom design system (CSS variables, light/dark mode, reusable components) and **no frontend frameworks**, backed by a Flask + Pandas analysis engine.
+
+`HTML` `CSS` `JavaScript` `Chart.js` `Flask` `Pandas` `NumPy` `Scikit-learn` `SQLite`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -115,12 +129,16 @@ Solving basic to medium-level problems to sharpen logic, DSA and problem-solving
 
 **Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend" />
+<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
 
 **Data & Analytics**<br/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+
+**Backend (Exploring)**<br/>
+<img src="https://skillicons.dev/icons?i=flask,sqlite&theme=dark" alt="Flask, SQLite" />
 
 <br/><br/>
 
@@ -144,6 +162,7 @@ Solving basic to medium-level problems to sharpen logic, DSA and problem-solving
 <img src="https://img.shields.io/badge/DSA-In%20Progress-8957E5?style=flat-square" alt="DSA" />
 <img src="https://img.shields.io/badge/Frontend-In%20Progress-E34F26?style=flat-square&logo=html5&logoColor=white" alt="Frontend" />
 <img src="https://img.shields.io/badge/Python-In%20Progress-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-Exploring-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
 <img src="https://img.shields.io/badge/Excel%20Analytics-In%20Progress-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Excel" />
 <img src="https://img.shields.io/badge/Problem%20Solving-Daily-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="Problem Solving" />
 
@@ -179,7 +198,11 @@ Solving basic to medium-level problems to sharpen logic, DSA and problem-solving
 <h2 align="center">Contribution Snake</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/assiantadarsh/assiantadarsh/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="95%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/assiantadarsh/assiantadarsh/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/assiantadarsh/assiantadarsh/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/assiantadarsh/assiantadarsh/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="95%" />
+  </picture>
 </div>
 
 <br/>
@@ -200,7 +223,7 @@ Solving basic to medium-level problems to sharpen logic, DSA and problem-solving
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&pause=1200&color=8B949E&center=true&vCenter=true&width=520&lines=Code+%C2%B7+Learn+%C2%B7+Build+%C2%B7+Improve;Thanks+for+visiting+my+profile" alt="Footer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=8B949E&center=true&vCenter=true&width=520&lines=Code+%C2%B7+Learn+%C2%B7+Build+%C2%B7+Improve;Thanks+for+visiting+my+profile" alt="Footer" />
 
 </div>
 
